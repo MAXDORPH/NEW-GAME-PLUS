@@ -93,8 +93,6 @@ The mod replaces the original chapter and boss levels, so it may conflict with o
 - **NickPasta** — [level editor](https://www.nexusmods.com/mewgenics/mods/190) used to make the levels.
 - **Mewtator** — [mod loader](https://www.nexusmods.com/mewgenics/mods/1).
 
-See also: [MPPvP](https://github.com/MAXDORPH/MPPvP) — PvP mod for Mewgenics by MAXDOR.
-
 This is a fan-made mod, not affiliated with the developers of Mewgenics.
 
 ---
@@ -180,7 +178,5 @@ load M_BossName_Difficulty
 - **MAXDOR** — автор NEW GAME PLUS.
 - **NickPasta** — [редактор уровней](https://www.nexusmods.com/mewgenics/mods/190), в котором сделаны уровни.
 - **Mewtator** — [загрузчик модов](https://www.nexusmods.com/mewgenics/mods/1).
-
-См. также: [MPPvP](https://github.com/MAXDORPH/MPPvP) — PvP-мод для Mewgenics от MAXDOR.
 
 Это фанатский мод, он не связан с разработчиками Mewgenics.
