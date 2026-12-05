@@ -5,7 +5,7 @@
 **NEW GAME PLUS** is a New Game+ mod for Mewgenics. It replaces the original chapter and boss levels with **over 1,750 harder levels**, reworks loot, furniture and item pools, and adds new enemies, bosses, weather, props, side quests and items.
 It is meant to be played after finishing the base game.
 
-📦 **Download:** [Nexus Mods](https://www.nexusmods.com/mewgenics/mods/354)
+📦 **Download (latest version):** [GitHub Releases](https://github.com/MAXDORPH/NEW-GAME-PLUS/releases/latest) · [Nexus Mods](https://www.nexusmods.com/mewgenics/mods/354)
 
 [English](#english) · [Русский](#русский)
 
@@ -80,7 +80,7 @@ Available bosses: Guillotina 1, 2 and 3, Zaratana, Pyrophina, PvsZ, C-800, C-100
 ### Installation
 
 1. Install [Mewtator](https://www.nexusmods.com/mewgenics/mods/1).
-2. Download the mod from [Nexus Mods](https://www.nexusmods.com/mewgenics/mods/354).
+2. Download `NEW GAME PLUS.zip` from [GitHub Releases](https://github.com/MAXDORPH/NEW-GAME-PLUS/releases/latest) or from [Nexus Mods](https://www.nexusmods.com/mewgenics/mods/354).
 3. Unzip it and move the `NEW GAME PLUS` folder into Mewtator's `mods` folder.
 4. Launch the modded game.
 5. Start a new playthrough.
@@ -166,7 +166,7 @@ load M_BossName_Difficulty
 ### Установка
 
 1. Установите [Mewtator](https://www.nexusmods.com/mewgenics/mods/1).
-2. Скачайте мод с [Nexus Mods](https://www.nexusmods.com/mewgenics/mods/354).
+2. Скачайте `NEW GAME PLUS.zip` со страницы [GitHub Releases](https://github.com/MAXDORPH/NEW-GAME-PLUS/releases/latest) или с [Nexus Mods](https://www.nexusmods.com/mewgenics/mods/354).
 3. Распакуйте архив и перенесите папку `NEW GAME PLUS` в папку `mods` у Mewtator.
 4. Запустите игру с модами.
 5. Начните новое прохождение.
